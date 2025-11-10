@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UbaxPro - Seu Acompanhamento Inteligente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>UbaxPro</h1>
+    <p>Seu assistente para acompanhar Ozempic, proteínas, fibras e água.</p>
+    <a href="https://ubaxpro.netlify.app/ubaxpro_full_site.zip" class="download-btn" download>📦 Baixar App (.zip)</a>
+  </header>
+
+  <main>
+    <div class="quiz-container" id="quiz">
+      <h2>Responda o quiz rápido</h2>
+
+      <!-- Página 1 -->
+      <div class="quiz-page" data-page="1">
+        <div class="question">1. Quantas proteínas você consome por dia?</div>
+        <input type="text" placeholder="Digite sua resposta..." />
+        <div class="question">2. Você bebe pelo menos 2L de água por dia?</div>
+        <input type="text" placeholder="Sim ou Não" />
+        <button class="next-btn">Próxima</button>
+      </div>
+
+      <!-- Página 2 -->
+      <div class="quiz-page hidden" data-page="2">
+        <div class="question">3. Com que frequência aplica o Ozempic?</div>
+        <input type="text" placeholder="Ex: 1x por semana" />
+        <div class="question">4. Quantas vezes por semana faz atividade física?</div>
+        <input type="text" placeholder="Digite sua resposta..." />
+        <button class="next-btn">Próxima</button>
+      </div>
+
+      <!-- Página 3 -->
+      <div class="quiz-page hidden" data-page="3">
+        <div class="question">5. Você consome frutas diariamente?</div>
+        <input type="text" placeholder="Sim ou Não" />
+        <div class="question">6. Consome vegetais em todas as refeições?</div>
+        <input type="text" placeholder="Sim ou Não" />
+        <button class="next-btn">Próxima</button>
+      </div>
+
+      <!-- Página 4 -->
+      <div class="quiz-page hidden" data-page="4">
+        <div class="question">7. Quantas horas você dorme por noite?</div>
+        <input type="text" placeholder="Digite sua resposta..." />
+        <div class="question">8. Você costuma sentir fome fora do horário das refeições?</div>
+        <input type="text" placeholder="Sim ou Não" />
+        <button class="next-btn">Próxima</button>
+      </div>
+
+      <!-- Página 5 -->
+      <div class="quiz-page hidden" data-page="5">
+        <div class="question">9. Você sente dificuldade em seguir a dieta?</div>
+        <input type="text" placeholder="Sim ou Não" />
+        <div class="question">10. Tem acompanhamento médico regular?</div>
+        <input type="text" placeholder="Sim ou Não" />
+        <button id="finishQuiz">Finalizar Quiz</button>
+      </div>
+    </div>
+
+    <div id="payment" class="hidden">
+      <h2>Pagamento via Pix</h2>
+      <p>💰 Valor: <strong>R$29,90</strong></p>
+      <p>Pix: <strong>91981761149</strong></p>
+      
+      <!-- Botão abrir direto Pix -->
+      <button onclick="window.location.href='pix:91981761149?amount=29.90&message=Pagamento%20UbaxPro'">
+        Pagar com Pix
+      </button>
+
+      <p>Após o pagamento, envie o comprovante no WhatsApp abaixo 👇</p>
+      <button onclick="window.location.href='https://wa.me/5591981761149'">
+        Enviar Comprovante no WhatsApp
+      </button>
+
+      <a href="https://ubaxpro.netlify.app/ubaxpro_full_site.zip" class="download-btn" download>
+        📦 Baixar App (.zip)
+      </a>
+    </div>
+  </main>
+
+  <a href="https://wa.me/5591981761149" class="whatsapp-float" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
